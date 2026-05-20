@@ -1,0 +1,6 @@
+msg/DacCmd.idl
+msg/DacCmd.msg
+msg/I2cRaw.idl
+msg/I2cRaw.msg
+msg/MotorCmd.idl
+msg/MotorCmd.msg

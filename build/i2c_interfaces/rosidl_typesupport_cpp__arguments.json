@@ -1,0 +1,21 @@
+{
+  "package_name": "i2c_interfaces",
+  "output_dir": "/home/user/ros2_ws/build/i2c_interfaces/rosidl_typesupport_cpp/i2c_interfaces",
+  "template_dir": "/opt/ros/humble/share/rosidl_typesupport_cpp/resource",
+  "idl_tuples": [
+    "/home/user/ros2_ws/build/i2c_interfaces/rosidl_adapter/i2c_interfaces:msg/MotorCmd.idl",
+    "/home/user/ros2_ws/build/i2c_interfaces/rosidl_adapter/i2c_interfaces:msg/DacCmd.idl",
+    "/home/user/ros2_ws/build/i2c_interfaces/rosidl_adapter/i2c_interfaces:msg/I2cRaw.idl"
+  ],
+  "target_dependencies": [
+    "/opt/ros/humble/lib/rosidl_typesupport_cpp/rosidl_typesupport_cpp",
+    "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_typesupport_cpp/__init__.py",
+    "/opt/ros/humble/share/rosidl_typesupport_cpp/resource/action__type_support.cpp.em",
+    "/opt/ros/humble/share/rosidl_typesupport_cpp/resource/idl__type_support.cpp.em",
+    "/opt/ros/humble/share/rosidl_typesupport_cpp/resource/msg__type_support.cpp.em",
+    "/opt/ros/humble/share/rosidl_typesupport_cpp/resource/srv__type_support.cpp.em",
+    "/home/user/ros2_ws/build/i2c_interfaces/rosidl_adapter/i2c_interfaces/msg/MotorCmd.idl",
+    "/home/user/ros2_ws/build/i2c_interfaces/rosidl_adapter/i2c_interfaces/msg/DacCmd.idl",
+    "/home/user/ros2_ws/build/i2c_interfaces/rosidl_adapter/i2c_interfaces/msg/I2cRaw.idl"
+  ]
+}

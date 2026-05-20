@@ -1,0 +1,258 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-f962b525cfdb087c8375.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "i2c_interfaces__py",
+					"jsonFile" : "directory-i2c_interfaces__py-Release-7e6bd5aa9ad0426025cb.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/user/ros2_ws/build/i2c_interfaces/i2c_interfaces__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "i2c_interfaces__rs",
+					"jsonFile" : "directory-i2c_interfaces__rs-Release-7773cb6403ce3b7f0f73.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/user/ros2_ws/build/i2c_interfaces/i2c_interfaces__rs",
+					"targetIndexes" : 
+					[
+						16
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "i2c_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_i2c_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_i2c_interfaces_egg-Release-78da77dae22ebcb90203.json",
+					"name" : "ament_cmake_python_build_i2c_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_i2c_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_i2c_interfaces-Release-8ad73a453b01382920e1.json",
+					"name" : "ament_cmake_python_copy_i2c_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "i2c_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-i2c_interfaces-Release-f1a49034f869543e60d3.json",
+					"name" : "i2c_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "i2c_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-i2c_interfaces__cpp-Release-019fd19044c6600e8bbe.json",
+					"name" : "i2c_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "i2c_interfaces__py::@f4a26a12ed57d0e2cf5f",
+					"jsonFile" : "target-i2c_interfaces__py-Release-c9bbbda6ec9118209f74.json",
+					"name" : "i2c_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "i2c_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-i2c_interfaces__rosidl_generator_c-Release-bbaabb4334c62953ae22.json",
+					"name" : "i2c_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "i2c_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-i2c_interfaces__rosidl_generator_py-Release-126faad89b3b8aec6f34.json",
+					"name" : "i2c_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "i2c_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-i2c_interfaces__rosidl_typesupport_c-Release-fd5fb2733a296b755071.json",
+					"name" : "i2c_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "i2c_interfaces__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-i2c_interfaces__rosidl_typesupport_c__pyext-Release-7992439e2345d8efe808.json",
+					"name" : "i2c_interfaces__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "i2c_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-i2c_interfaces__rosidl_typesupport_cpp-Release-9762341f3459892a1120.json",
+					"name" : "i2c_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "i2c_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-i2c_interfaces__rosidl_typesupport_fastrtps_c-Release-58a0b11000a6493305bd.json",
+					"name" : "i2c_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "i2c_interfaces__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-i2c_interfaces__rosidl_typesupport_fastrtps_c__pyext-Release-8daa26d87bc3324087d1.json",
+					"name" : "i2c_interfaces__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "i2c_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-i2c_interfaces__rosidl_typesupport_fastrtps_cpp-Release-15a7a5fc18918a714271.json",
+					"name" : "i2c_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "i2c_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-i2c_interfaces__rosidl_typesupport_introspection_c-Release-34ea4371a893f25476cb.json",
+					"name" : "i2c_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "i2c_interfaces__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-i2c_interfaces__rosidl_typesupport_introspection_c__pyext-Release-e45c629a897b8a804720.json",
+					"name" : "i2c_interfaces__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "i2c_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-i2c_interfaces__rosidl_typesupport_introspection_cpp-Release-3de69dc69ac5b32c5083.json",
+					"name" : "i2c_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "i2c_interfaces__rs::@7229d4e70f2b0958bf36",
+					"jsonFile" : "target-i2c_interfaces__rs-Release-ea17f91cd977b2737941.json",
+					"name" : "i2c_interfaces__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "i2c_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-i2c_interfaces_uninstall-Release-948d38fae91df9ba29b7.json",
+					"name" : "i2c_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-ca754e835bb466a3356d.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/user/ros2_ws/build/i2c_interfaces",
+		"source" : "/home/user/ros2_ws/src/i2c_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

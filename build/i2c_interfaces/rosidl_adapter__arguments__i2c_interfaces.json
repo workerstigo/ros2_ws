@@ -1,0 +1,8 @@
+{
+  "package_name": "i2c_interfaces",
+  "non_idl_tuples": [
+    "/home/user/ros2_ws/src/i2c_interfaces:msg/MotorCmd.msg",
+    "/home/user/ros2_ws/src/i2c_interfaces:msg/DacCmd.msg",
+    "/home/user/ros2_ws/src/i2c_interfaces:msg/I2cRaw.msg"
+  ]
+}

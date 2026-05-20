@@ -1,0 +1,12 @@
+Metadata-Version: 2.1
+Name: esp-bridge
+Version: 0.0.0
+Summary: Bridge between ROS2 /cmd_vel and ESP32 via WebSocket
+Home-page: UNKNOWN
+Maintainer: user
+Maintainer-email: user@todo.todo
+License: Apache-2.0
+Platform: UNKNOWN
+
+UNKNOWN
+

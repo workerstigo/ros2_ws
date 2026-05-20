@@ -1,0 +1,16 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from i2c_interfaces/msg/MotorCmd.msg
+// generated code does not contain a copyright notice
+
+
+module i2c_interfaces {
+  module msg {
+    struct MotorCmd {
+      string id;
+
+      int32 direction;
+
+      int32 intensity;
+    };
+  };
+};
