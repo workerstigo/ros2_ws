@@ -1,3 +1,0 @@
-[console_scripts]
-landmarks_to_occupancy = landmarks_to_occupancy.landmarks_to_occupancy:main
-

@@ -1,9 +1,0 @@
-/home/user/ros2_ws/build/i2c_bridge_js/CMakeFiles/uninstall.dir
-/home/user/ros2_ws/build/i2c_bridge_js/CMakeFiles/i2c_bridge_js_uninstall.dir
-/home/user/ros2_ws/build/i2c_bridge_js/CMakeFiles/test.dir
-/home/user/ros2_ws/build/i2c_bridge_js/CMakeFiles/edit_cache.dir
-/home/user/ros2_ws/build/i2c_bridge_js/CMakeFiles/rebuild_cache.dir
-/home/user/ros2_ws/build/i2c_bridge_js/CMakeFiles/list_install_components.dir
-/home/user/ros2_ws/build/i2c_bridge_js/CMakeFiles/install.dir
-/home/user/ros2_ws/build/i2c_bridge_js/CMakeFiles/install/local.dir
-/home/user/ros2_ws/build/i2c_bridge_js/CMakeFiles/install/strip.dir

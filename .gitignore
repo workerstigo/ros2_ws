@@ -1,0 +1,6 @@
+build/
+install/
+log/
+node_modules/
+__pycache__/
+*.pyc
